@@ -1,4 +1,3 @@
-# Namespaces
 Swoosh as a stand-alone library also comes with other utilities specific to but not limited to gaming.
 
 ## using namespace swoosh;
