@@ -1,7 +1,7 @@
 Welcome to the Swoosh wiki!
 ---
 
-Want to see what else comes with Swoosh? Visit the [https://github.com/TheMaverickProgrammer/Swoosh/wiki/Namespaces](namespace) article.
+Want to see what else comes with Swoosh? Visit the [namespaces](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Namespaces) article.
 
 Want to embed GLSL into your segue effects? Visit the [GLSL embed](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Embed-GLSL) article.
 
