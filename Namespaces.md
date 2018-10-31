@@ -32,3 +32,5 @@ Math that makes cool animations over time with little effort
 * function [_double_ linear(_elapsed_, _duration_, _exponent_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L5)
 * function [_double_ wideParabola(_elapsed_, _duration_, _exponent_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L25)
 
+## using namespace swoosh::glsl;
+This namespace is useless by itself but it does export the `GLSL(version, shader)` macro that makes it easy to write shaders [directly into your source files](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Embed-GLSL). 
