@@ -1,4 +1,4 @@
-Swoosh can embed GLSL without strings; making it looks completely natural and retaining your IDE syntax highlighting. 
+Swoosh can embed GLSL without strings; making it look completely natural and retaining your IDE syntax highlighting. 
 
 First add `#include <Swoosh/EmbedGLSL.h>` to the top of your file. 
 
@@ -6,7 +6,7 @@ This will export a macro definition `GLSL(version, shader)` that returns `std::s
 
 e.g. `#version 110` would become `GLSL(110, ...)`. 
 
-After, we simply write our script as if it were another file.
+After, we simply write our script as if it were another class.
 
 ```C++
 auto CHECKERBOARD_FRAG_SHADER = GLSL 
@@ -43,3 +43,6 @@ Click on the Preprocessor Definitions line to invoke its editor
 Choose Edit...
 
 Copy "_CRT_SECURE_NO_WARNINGS" into the Preprocessor Definitions white box on the top. 
+
+# Embedding textures
+Get started [here](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Embed-Texture).
