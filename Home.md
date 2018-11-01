@@ -8,7 +8,10 @@ Here is a list of all the segue effects that come with the library:
 5. ZoomOut
 6. HorizontalSlice
 7. VerticalSlice
-8. PageTurn
+8. HorizontalOpen
+9. VerticalOpen
+10. PageTurn
+11. WhiteWashFade
 
 ---
 
