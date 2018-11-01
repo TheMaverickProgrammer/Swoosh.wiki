@@ -28,9 +28,12 @@ Game logic and utility functions to shorten SFML code
 
 ## using namespace swoosh::ease;
 Math that makes cool animations over time with little effort
+Each function returns a value from 0 -> 1.0
 
 * function [_double_ linear(_elapsed_, _duration_, _exponent_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L5)
 * function [_double_ wideParabola(_elapsed_, _duration_, _exponent_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L25)
+* function [_double_ bezierPopIn(_elapsed_, _duration_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L25)
+* function [_double_ bezierPopOut(_elapsed_, _duration_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L25)
 
 ## using namespace swoosh::glsl;
 This namespace is useless by itself but it does export the `GLSL(version, shader)` macro that makes it easy to write shaders [directly into your source files](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Embed-GLSL). 
