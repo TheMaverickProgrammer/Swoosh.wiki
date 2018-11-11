@@ -15,11 +15,11 @@ Here is a list of all the segue effects that come with the library:
 12. BlackWashFade
 ---
 
-Want to see what else comes with Swoosh? 
+Want to see what else comes with Swoosh? Lots.
 
 * Visit the [namespaces](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Namespaces) article.
 
-Want to embed GLSL into your segue effects? 
+Want to embed GLSL into your segue effects? Easy!
 
 * Visit the [GLSL embed](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Embed-GLSL) article.
 
