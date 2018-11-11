@@ -30,4 +30,4 @@ Want to embed textures directly into your segue source file?
 
 Check out this awesome pokemon remake using swoosh!
 
-[![clip](https://media.giphy.com/media/1WbJank711TIIMmVr4/giphy.gif)](https://github.com/TheMaverickProgrammer/PokemonHeartGold-Swoosh/edit/master/README.md)
+[![clip](https://media.giphy.com/media/1WbJank711TIIMmVr4/giphy.gif)](https://github.com/TheMaverickProgrammer/PokemonHeartGold-Swoosh)
