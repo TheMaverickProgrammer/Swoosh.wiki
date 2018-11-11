@@ -12,7 +12,7 @@ Here is a list of all the segue effects that come with the library:
 9. VerticalOpen
 10. PageTurn
 11. WhiteWashFade
-
+12. BlackWashFade
 ---
 
 Want to see what else comes with Swoosh? 
@@ -25,3 +25,9 @@ Want to embed GLSL into your segue effects?
 
 Want to embed textures directly into your segue source file? 
 * Visit the [texture embed](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Embed-Texture) article.
+
+--- 
+
+Check out this awesome pokemon remake using swoosh!
+
+[![clip](https://media.giphy.com/media/1WbJank711TIIMmVr4/giphy.gif)](https://github.com/TheMaverickProgrammer/PokemonHeartGold-Swoosh/edit/master/README.md)
