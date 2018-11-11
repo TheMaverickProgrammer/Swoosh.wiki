@@ -6,10 +6,10 @@ The basics
 * class [Activity](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Activity.h)
 * class [Segue](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Segue.h)
 * class [ActivityController](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActivityController.h)
-
-ActionList, ActionItems, and useful action types
-
 * class [Timer](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Timer.h)
+
+ActionList and useful action item types
+
 * class [ActionList](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActionList.h#L68)
 * class [ActionItem](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActionList.h#L11)
 * class [BlockingActionItem](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActionList.h#L40)
