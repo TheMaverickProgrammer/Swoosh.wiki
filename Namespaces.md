@@ -6,7 +6,16 @@ The basics
 * class [Activity](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Activity.h)
 * class [Segue](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Segue.h)
 * class [ActivityController](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActivityController.h)
+
+ActionList, ActionItems, and useful action types
+
 * class [Timer](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Timer.h)
+* class [ActionList](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActionList.h#L68)
+* class [ActionItem](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActionList.h#L11)
+* class [BlockingActionItem](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActionList.h#L40)
+* class [ClearPreviousActions](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActionList.h#L187)
+* class [ClearAllActions](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActionList.h#L226)
+* class [ConditionalBranchListAction](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActionList.h#L266)
 
 ## using namespace swoosh::ease;
 Math that makes cool animations over time with little effort
