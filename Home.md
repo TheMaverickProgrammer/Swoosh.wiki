@@ -13,6 +13,7 @@ Here is a list of all the segue effects that come with the library:
 10. PageTurn
 11. WhiteWashFade
 12. BlackWashFade
+13. PixelateBlackWashFade -- as seen in [super mario games](https://youtu.be/5-Zua_2agbc?t=44)
 ---
 
 Want to see what else comes with Swoosh? Lots.
