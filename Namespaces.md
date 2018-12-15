@@ -34,13 +34,17 @@ Aliases tucked away to make the library easier to use
 * typename milliseconds
 * typename microseconds
 
+Inputs used for some segues
+
+* enum direction { left, right, up, down };
+
 ## using namespace swoosh::game;
 Game logic and utility functions to shorten SFML code
 
 * function [_bool_ doesCollide(_a_, _b_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Game.h#L9)
 * function [_double_ angleTo(_subject_, _target_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Game.h#L24)
 * function [_vector2_ normalize(_input_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Game.h#L37)
-* function [_vector2_ direction(_target_, _dest_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Game.h#L45)
+* function [_vector2_ directionTo(_target_, _dest_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Game.h#L45)
 * function [void setOrigin(_sprite_, _fx_, _fy_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Game.h#L52)
 * function [void setOrigin(_text_, _fx_, _fy_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Game.h#L56)
 
