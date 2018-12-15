@@ -4,16 +4,19 @@ Here is a list of all the segue effects that come with the library:
 1. BlendFadeIn
 2. Checkerboard
 3. SlideIn
-4. ZoomIn
-5. ZoomOut
-6. HorizontalSlice
-7. VerticalSlice
-8. HorizontalOpen
-9. VerticalOpen
-10. PageTurn
-11. WhiteWashFade
-12. BlackWashFade
-13. PixelateBlackWashFade -- as seen in [super mario games](https://youtu.be/5-Zua_2agbc?t=44)
+4. PushIn
+5. SwipeIn
+6. ZoomIn
+7. ZoomOut
+8. HorizontalSlice
+9. VerticalSlice
+10. HorizontalOpen
+11. VerticalOpen
+12. PageTurn
+13. WhiteWashFade
+14. BlackWashFade
+15. PixelateBlackWashFade -- as seen in [super mario games](https://youtu.be/5-Zua_2agbc?t=44)
+16. BlurFadeIn
 ---
 
 Want to see what else comes with Swoosh? Lots.
