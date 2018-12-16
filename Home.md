@@ -1,6 +1,9 @@
 Welcome to the Swoosh wiki!
 ---
+The (*) denotes directional transitions that move from one side of the screen to the other.
+
 Here is a list of all the segue effects that come with the library:
+
 1. BlendFadeIn
 2. Checkerboard
 3. SlideIn*
@@ -20,7 +23,7 @@ Here is a list of all the segue effects that come with the library:
 17. DiamondTileSwipe*
 18. DiamondTileCircle
 
-* - directional transitions, begin from side of the screen
+
 ---
 
 Want to see what else comes with Swoosh? Lots.
