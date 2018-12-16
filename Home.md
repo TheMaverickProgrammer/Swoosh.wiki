@@ -3,9 +3,9 @@ Welcome to the Swoosh wiki!
 Here is a list of all the segue effects that come with the library:
 1. BlendFadeIn
 2. Checkerboard
-3. SlideIn
-4. PushIn
-5. SwipeIn
+3. SlideIn*
+4. PushIn*
+5. SwipeIn*
 6. ZoomIn
 7. ZoomOut
 8. HorizontalSlice
@@ -17,6 +17,10 @@ Here is a list of all the segue effects that come with the library:
 14. BlackWashFade
 15. PixelateBlackWashFade -- as seen in [super mario games](https://youtu.be/5-Zua_2agbc?t=44)
 16. BlurFadeIn
+17. DiamondTileSwipe*
+18. DiamondTileCircle
+
+* - directional transitions, begin from side of the screen
 ---
 
 Want to see what else comes with Swoosh? Lots.
