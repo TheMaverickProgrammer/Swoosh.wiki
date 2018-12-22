@@ -22,7 +22,8 @@ Here is a list of all the segue effects that come with the library:
 16. BlurFadeIn
 17. DiamondTileSwipe*
 18. DiamondTileCircle
-
+19. CircleOpen
+20. CircleClose
 
 ---
 
