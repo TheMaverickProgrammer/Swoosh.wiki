@@ -24,6 +24,9 @@ Here is a list of all the segue effects that come with the library:
 18. DiamondTileCircle
 19. CircleOpen
 20. CircleClose
+21. Cube3D*
+22. RadialCCW
+23. Morph
 
 ---
 
