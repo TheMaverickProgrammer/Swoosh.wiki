@@ -1,8 +1,13 @@
-Sometimes your segue effects need extra sample textures. We can embed textures in the header file. Or maybe you want to change one of the segues textures that comes with.
+Sometimes your segue effects need extra sample textures. 
+
+If you're an advanced programmer, you can create a super-class of the `ActivityController` that has access to your media and simply share those resources with the segue in the constructor.
+
+But if you want to share your segue with the public, shipping an extra file is not ideal. Solution: We can embed textures in the header file. 
 
 This is purely optional and if you want to make sharing your segues as easy as possible, is great practice.
 
 ---
+In this tutorial, we will use our own checkerboard pattern.
 
 One, [download GIMP](https://www.gimp.org/downloads/).
 
@@ -44,9 +49,7 @@ Seven, save. Open the file contents. You'll see a struct you can copy and paste 
     pattern.loadFromImage(buffer);
 
     // Set the texture as one of our shader's uniform
-    shader.loadFromMemory(CHECKERBOARD_FRAG_SHADER, sf::Shader::Fragment);
+    shader.loadFromMemory(MY_CHECKERBOARD_FRAG_SHADER, sf::Shader::Fragment);
     shader.setUniform("texture", sf::Shader::CurrentTexture);
     shader.setUniform("pattern", pattern);
 ```
-
-To see a working example, view the [Checkerboard segue](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Segues/Checkerboard.h).
