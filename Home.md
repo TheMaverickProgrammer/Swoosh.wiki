@@ -1,7 +1,5 @@
 Welcome to the Swoosh wiki!
 ---
-The (*) denotes directional transitions that move from one side of the screen to the other. Designate the direction using the enum `intent::direction` as a template argument.
-
 Here is a list of all the segue effects that come with the library:
 
 1. BlendFadeIn
@@ -27,6 +25,12 @@ Here is a list of all the segue effects that come with the library:
 21. Cube3D*
 22. RadialCCW
 23. Morph
+24. CrossZoom
+25. ZoomFadeIn
+
+The (*) denotes directional transitions that move from one side of the screen to the other. 
+
+The user must designate the direction using the enum `intent::direction` as a template argument.
 
 ---
 
