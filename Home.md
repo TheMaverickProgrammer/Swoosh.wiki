@@ -27,6 +27,7 @@ Here is a list of all the segue effects that come with the library:
 23. Morph
 24. CrossZoom
 25. ZoomFadeIn
+26. ZoomFadeInBounce
 
 The (*) denotes directional transitions that move from one side of the screen to the other. 
 
