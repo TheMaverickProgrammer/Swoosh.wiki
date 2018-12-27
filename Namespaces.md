@@ -19,6 +19,7 @@ ActionList and useful action item types
 
 ## using namespace swoosh::ease;
 Math that makes cool animations over time with little effort
+
 Each function returns a value from 0 -> 1.0
 
 * function [_double_ linear(_elapsed_, _duration_, _exponent_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L16)
