@@ -41,6 +41,24 @@ Inputs used for some segues
 
 * enum direction { left, right, up, down };
 
+## using namespace swoosh::glsl;
+Shader effects you can use in your SFML apps or create custom segue effects
+
+Also exports the `GLSL(version, shader)` macro that makes it easy to write shaders [directly into your source files](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Embed-GLSL). 
+
+* class Shader
+* class FastGausianBlur
+* class Checkerboard
+* class CircleMask
+* class RetroBlit
+* class CrossZoom
+* class Morph
+* class PageTurn
+* class Pixelate
+* class RadialCCW
+
+Each shader object can `[apply()](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Shaders.h#L24)` themselves directly onto a render surface or use `const sf::Shader& getShader() const` to [grab the shader info object](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Shaders.h#L21) object and apply directly onto other sprites in your scene.
+
 ## using namespace swoosh::game;
 Game logic and utility functions to shorten SFML code
 
@@ -50,6 +68,3 @@ Game logic and utility functions to shorten SFML code
 * function [_vector2_ directionTo(_target_, _dest_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Game.h#L45)
 * function [void setOrigin(_sprite_, _fx_, _fy_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Game.h#L52)
 * function [void setOrigin(_text_, _fx_, _fy_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Game.h#L56)
-
-## using namespace swoosh::glsl;
-This namespace is useless by itself but it does export the `GLSL(version, shader)` macro that makes it easy to write shaders [directly into your source files](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Embed-GLSL). 
