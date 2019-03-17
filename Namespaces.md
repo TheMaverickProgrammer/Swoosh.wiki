@@ -42,7 +42,7 @@ Inputs used for some segues
 * enum direction { left, right, up, down };
 
 ## using namespace swoosh::glsl;
-Shader effects you can use in your SFML apps or create custom segue effects
+Built-in shader effects you can use in your SFML apps or create custom segue effects
 
 Also exports the `GLSL(version, shader)` macro that makes it easy to write shaders [directly into your source files](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Embed-GLSL). 
 
