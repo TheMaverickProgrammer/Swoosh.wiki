@@ -30,19 +30,5 @@ auto CHECKERBOARD_FRAG_SHADER = GLSL
   }
 );
 ```
-
-# ON VISUAL STUDIO
-One of the functions used in the macro uses C string functions that VS does not like. They are perfectly fine to use. 
-
-Press Alt-F7 or right click in solution explorer and select "Properties"
-
-Then drop to Configurations:All Configurations
-
-Click on the Preprocessor Definitions line to invoke its editor
-
-Choose Edit...
-
-Copy "_CRT_SECURE_NO_WARNINGS" into the Preprocessor Definitions white box on the top. 
-
 # Embedding textures
 Get started [here](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Embed-Texture).
