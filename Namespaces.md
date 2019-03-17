@@ -57,7 +57,9 @@ Also exports the `GLSL(version, shader)` macro that makes it easy to write shade
 * class Pixelate
 * class RadialCCW
 
-Each shader object can `[apply()](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Shaders.h#L24)` themselves directly onto a render surface or use `const sf::Shader& getShader() const` to [grab the shader info object](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Shaders.h#L21) object and apply directly onto other sprites in your scene.
+Each shader object can [apply()](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Shaders.h#L24) themselves directly onto a render surface 
+
+Use `const sf::Shader& getShader() const` to [grab the shader info object](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Shaders.h#L21) object and apply directly onto other sprites in your scene.
 
 ## using namespace swoosh::game;
 Game logic and utility functions to shorten SFML code
