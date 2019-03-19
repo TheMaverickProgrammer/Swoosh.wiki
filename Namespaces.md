@@ -1,4 +1,4 @@
-Swoosh library also comes with other utilities specifically designed to add polish to your applications.
+Swoosh library also comes with other utilities specifically to add polish to your SFML applications
 
 ## using namespace swoosh;
 The basics
