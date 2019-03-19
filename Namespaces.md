@@ -1,4 +1,4 @@
-Swoosh as a stand-alone library also comes with other utilities specific to but not limited to gaming.
+Swoosh library also comes with other utilities specific to but not limited to gaming.
 
 ## using namespace swoosh;
 The basics
