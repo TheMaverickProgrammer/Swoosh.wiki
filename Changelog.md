@@ -10,5 +10,5 @@
 * RetroBlit shader
 
 # v1.0
-* 26 shaders
+* 26 screen transition types
 * First public release
