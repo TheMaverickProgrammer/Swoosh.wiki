@@ -1,4 +1,4 @@
-# v1.2.1
+# v1.2.2
 5/16/2020
 
 * Added a new controller action `replace<>` which will replace the current running activity directly in the stack and seamlessly if using segues.
