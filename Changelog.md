@@ -1,4 +1,12 @@
 # v1.2.1
+5/16/2020
+
+* Added a new controller action `replace<>` which will replace the current running activity directly in the stack and seamlessly if using segues.
+* Added `isOptimizedForPerformance()` for segues and activities to detect if the app needs to run less graphics-intensive code. This is useful when writing custom segues for mobile devices.
+* ActivityController can now be inherited safely (virtual deconstructor). This was an oversight that should have been in since the first release
+* Cleaned up some bugs in the demo project
+
+# v1.2.1
 8/10/2019
 
 * Added a state flag for activities to determine whether they have started once before upon returning. Some activites may be added to the stack and untouched before starting via a `queuePop()` action. However the old design assumed activities in the stack would simply call `onResume()`
