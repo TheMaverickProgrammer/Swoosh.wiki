@@ -1,3 +1,11 @@
+# v1.2.3
+6/9/2020
+
+* If the first activity is a segue, the AC will copy the screen buffer and use it as a "blank" activity for transition effects
+* CMake scripts to build the example demo across supported platforms (64-bit)
+* All cast warnings resolved
+* Renamed `namespace intent` to `namespace types`
+
 # v1.2.2
 5/16/2020
 
