@@ -46,9 +46,3 @@ Want to embed GLSL into your segue effects? Easy!
 
 Want to embed textures directly into your segue source file? 
 * Visit the [texture embed](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Embed-Texture) article.
-
---- 
-
-Check out this awesome pokemon remake using swoosh!
-
-[![clip](https://media.giphy.com/media/1WbJank711TIIMmVr4/giphy.gif)](https://github.com/TheMaverickProgrammer/PokemonHeartGold-Swoosh)
