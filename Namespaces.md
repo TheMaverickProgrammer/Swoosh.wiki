@@ -17,7 +17,7 @@ ActionList and useful action item types
 * class [ClearAllActions](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActionList.h#L226)
 * class [ConditionalBranchListAction](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActionList.h#L266)
 
-## using namespace swoosh::ease;
+## using namespace swoosh::ease
 Math that makes cool animations over time with little effort
 
 Each function returns a value from 0 -> 1.0
@@ -29,7 +29,7 @@ Each function returns a value from 0 -> 1.0
 * function [_double_ bezierPopOut(_elapsed_, _duration_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L111)
 * function [_double_ sinuoidBounceOut(_elapsed_, _duration_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L133)
 
-## using namespace swoosh::types*;
+## using namespace swoosh::types*
 Aliases tucked away to make the library easier to use
 
 * typename segue<_Segue_, _Duration_>::to<_Destination_>
@@ -38,7 +38,7 @@ Aliases tucked away to make the library easier to use
 * typename microseconds
 * enum direction { left, right, up, down };
 
-## using namespace swoosh::glsl;
+## using namespace swoosh::glsl
 Built-in shader effects you can use in your SFML apps or create custom segue effects
 
 Also exports the `GLSL(version, shader)` macro that makes it easy to write shaders [directly into your source files](https://github.com/TheMaverickProgrammer/Swoosh/wiki/Embed-GLSL). 
@@ -70,4 +70,4 @@ Game logic and utility functions to shorten SFML code
 
 ---
 
-*originally `namespace intent;`. Changed in v1.2.3
+*originally `namespace intent`. Changed in v1.2.3
