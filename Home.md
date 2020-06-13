@@ -32,7 +32,7 @@ Here is a list of all the segue effects that come with the library:
 
 The (*) denotes directional transitions that move from one side of the screen to the other. 
 
-The user must designate the direction using the enum `intent::direction` as a template argument.
+The user must designate the direction using the enum `types::direction` as a template argument.
 
 ---
 
