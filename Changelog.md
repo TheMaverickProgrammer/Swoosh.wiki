@@ -1,3 +1,9 @@
+# v1.2.3b
+6/15/2020
+
+bugfix
+* CopyWindow now takes into consideration viewport settings so the copied screen fits in the re-rendered surface
+
 # v1.2.3
 6/9/2020
 
