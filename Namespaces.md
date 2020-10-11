@@ -5,7 +5,7 @@ The basics
 
 * class [Activity](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Activity.h)
 * class [Segue](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Segue.h)
-* class [CopyWindow](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActivityController.h#L535)
+* class [CopyWindow](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActivityController.h#L703)
 * class [ActivityController](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/ActivityController.h)
 * class [Timer](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Timer.h)
 
