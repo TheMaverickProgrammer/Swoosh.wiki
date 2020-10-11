@@ -1,3 +1,17 @@
+# v1.2.4
+10/10/2020
+
+features
+* queuePop() and queueRewind() are now just pop() and rewind()
+* optimizeForPerformance(true/false) is changed to optimizeForPerformance(const quality& mode)
+* quality can be { realtime, reduced, mobile } where each is best-to-worst quality but worst-to-best performance depending on your hardware
+* Segues can query the controller's quality set with getRequestedQuality()
+* Added much-needed doxygen style documentation throughout the entire project
+* New Dream segue effect
+
+bugfix
+* views were overwritten by the activity controller after creating new activities causing a brief moment where single-pass screen capturing would capture smaller versions of the screen 
+
 # v1.2.3b
 6/15/2020
 
