@@ -29,7 +29,7 @@ Here is a list of all the segue effects that come with the library:
 25. ZoomFadeIn
 26. ZoomFadeInBounce
 27. RetroBlit
-28. Dream
+28. [Dream](https://twitter.com/i/status/1315143680903254017)
 
 The (*) denotes directional transitions that move from one side of the screen to the other. 
 
