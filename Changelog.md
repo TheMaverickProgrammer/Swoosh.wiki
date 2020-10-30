@@ -5,7 +5,7 @@ bugfix
 * qualityLevel duplicate symbol detected in Segue.h
 * stackModifiedAction is an undefined variable detected by some users (thanks typename generation for missing this)
 * CopyWindow minor optimization
-* missing <assert> in Shader.h
+* missing `<assert>` in Shader.h
 
 # v1.2.4
 10/10/2020
