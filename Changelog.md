@@ -1,3 +1,12 @@
+# v1.2.6
+06/12/2021
+
+bugfix
+* ActionItem now has a virtual deconstructor
+
+features
+* powerful [Timer](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Timer.h) class to add [keyframe](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Timer.h#L245) animations
+
 # v1.2.5
 10/30/2020
 
