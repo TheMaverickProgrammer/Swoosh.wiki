@@ -23,13 +23,13 @@ Math that makes cool animations over time with little effort
 
 Each function returns a value from 0 -> 1.0 and case to type _T_
 
-* function [_T_ linear(_elapsed_, _duration_, _exponent_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L16)
-* function [_T_ inOut(_elapsed_, _duration_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L42)
-* function [_T_ wideParabola(_elapsed_, _duration_, _exponent_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L56)
-* function [_T_ bezierPopIn(_elapsed_, _duration_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L87)
-* function [_T_ bezierPopOut(_elapsed_, _duration_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L111)
-* function [_T_ sinuoidBounceOut(_elapsed_, _duration_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L133)
-* function [_T_ wane(_elapsed_, _duration_, _factor_)]()
+* function [_T_ linear(_elapsed_, _duration_, _exponent_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L28)
+* function [_T_ inOut(_elapsed_, _duration_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L48)
+* function [_T_ wideParabola(_elapsed_, _duration_, _exponent_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L65)
+* function [_T_ bezierPopIn(_elapsed_, _duration_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L91)
+* function [_T_ bezierPopOut(_elapsed_, _duration_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L115)
+* function [_T_ sinuoidBounceOut(_elapsed_, _duration_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L139)
+* function [_T_ wane(_elapsed_, _duration_, _factor_)](https://github.com/TheMaverickProgrammer/Swoosh/blob/master/src/Swoosh/Ease.h#L160)
  
 ## using namespace swoosh::types*
 Aliases tucked away to make the library easier to use
